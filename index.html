@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Remindly</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📅 Remindly - An Email Reminder  </h1>
+
+  <!-- Task Form -->
+  <form id="taskForm">
+    <input type="text" id="title" placeholder="Task Title" required />
+    <input type="email" id="email" placeholder="Your Email" required />
+    <input type="time" id="time" required />
+    <button type="submit">Add Task</button>
+  </form>
+
+  <!-- Task List -->
+  <ul id="taskList"></ul>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
