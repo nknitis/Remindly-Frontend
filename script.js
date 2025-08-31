@@ -1,4 +1,5 @@
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://remindy-backend-qgpt.onrender.com/api/tasks";
+
 
 document.getElementById("taskForm").addEventListener("submit", async (e) => {
   e.preventDefault();
